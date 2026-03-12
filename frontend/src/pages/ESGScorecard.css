@@ -1,0 +1,103 @@
+.scorecard-container{
+    display:flex;
+    height:100vh;
+    background:#f5f7fb;
+    font-family:Inter,system-ui;
+    }
+    
+    /* LEFT DOCUMENT PANEL */
+    
+    .documents-panel{
+    width:320px;
+    background:white;
+    padding:30px;
+    border-right:1px solid #e6eaf2;
+    }
+    
+    .document-card{
+    background:#f8fafc;
+    padding:16px;
+    border-radius:10px;
+    margin-bottom:12px;
+    cursor:pointer;
+    }
+    
+    .document-card:hover{
+    background:#eef2ff;
+    }
+    
+    .active-doc{
+    background:#3b82f6;
+    color:white;
+    }
+    
+    .doc-name{
+    font-weight:600;
+    }
+    
+    .doc-date{
+    font-size:12px;
+    opacity:0.7;
+    }
+    
+    
+    /* SCOREBOARD */
+    
+    .scoreboard{
+    flex:1;
+    padding:50px;
+    }
+    
+    .scoreboard h1{
+    font-size:28px;
+    margin-bottom:6px;
+    }
+    
+    .score-subtitle{
+    color:#64748b;
+    margin-bottom:30px;
+    }
+    
+    /* SCORE GRID */
+    
+    .score-grid{
+    display:grid;
+    grid-template-columns:repeat(2,250px);
+    gap:25px;
+    }
+    
+    .score-card{
+    background:white;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+    }
+    
+    .score-label{
+    font-size:14px;
+    color:#64748b;
+    margin-bottom:10px;
+    }
+    
+    .score-value{
+    font-size:36px;
+    font-weight:700;
+    }
+    
+    /* COLORS */
+    
+    .environmental{
+    border-top:5px solid #22c55e;
+    }
+    
+    .social{
+    border-top:5px solid #3b82f6;
+    }
+    
+    .governance{
+    border-top:5px solid #f59e0b;
+    }
+    
+    .overall{
+    border-top:5px solid #6366f1;
+    }

@@ -1,0 +1,26 @@
+cd backend
+
+python -m venv venv
+
+source venv/bin/activate     # mac/linux
+venv\Scripts\activate        # windows
+
+pip install -r requirements.txt
+
+uvicorn main:app --reload
+
+cd frontend
+
+npm install
+
+npm install react-router-dom react-icons recharts axios
+
+npm start
+
+
+Frontend → http://localhost:3000
+Backend  → http://localhost:8000
+
+pip install black
+pip install isort
+pip install pylint

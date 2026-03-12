@@ -1,0 +1,330 @@
+body{
+  margin:0;
+  font-family:"Inter", sans-serif;
+}
+
+/* BACKGROUND */
+
+.login-container{
+
+  height:100vh;
+
+  background-image:
+  linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+  url("https://images.unsplash.com/photo-1492724441997-5dc865305da7");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+
+/* HEADER */
+/* HEADER */
+
+.login-header{
+
+  position:absolute;
+
+  top:60px;
+
+  left:50%;
+
+  transform:translateX(-50%);
+
+  text-align:center;
+
+  padding:10px 30px;
+
+  border-radius:10px;
+
+  background:rgba(0,0,0,0.25);
+
+  backdrop-filter:blur(6px);
+
+  color:white;
+
+  animation:fadeDown 0.8s ease;
+
+}
+
+
+/* MAIN TITLE */
+
+
+
+/* SUBTITLE */
+
+
+
+/* LANGUAGE SELECTOR */
+
+/* TOP SUBTITLE */
+.brand-subtitle{
+
+  position:absolute;
+  top:50px;
+  left:50%;
+  transform:translateX(-50%);
+
+  font-size:14px;
+  font-weight:600;
+  letter-spacing:1px;
+
+  color:#eafff1;
+
+  padding:8px 20px;
+
+  border-radius:20px;
+
+  background:rgba(0,0,0,0.35);
+
+  border:1px solid rgba(46,204,113,0.5);
+
+  backdrop-filter:blur(6px);
+
+  box-shadow:
+    0 6px 20px rgba(0,0,0,0.35),
+    0 0 10px rgba(46,204,113,0.35);
+
+  text-transform:uppercase;
+
+}
+
+@keyframes taglineGlow{
+
+  from{
+    box-shadow:
+      0 6px 20px rgba(0,0,0,0.35),
+      0 0 12px rgba(26,143,60,0.3);
+  }
+
+  to{
+    box-shadow:
+      0 6px 20px rgba(0,0,0,0.35),
+      0 0 22px rgba(26,143,60,0.6);
+  }
+
+}
+
+
+/* MAIN TITLE */
+
+.brand{
+
+  position:absolute;
+
+  top:50px;
+
+  left:50%;
+
+  transform:translateX(-50%);
+
+  color:white;
+
+  font-weight:700;
+
+  font-size:32px;
+
+  letter-spacing:1px;
+
+  text-shadow:0 4px 12px rgba(0,0,0,0.6);
+
+}
+
+
+/* LANGUAGE SELECTOR */
+.lang{
+
+  position:fixed;
+
+  top:25px;
+
+  right:40px;
+
+  color:white;
+
+  font-size:14px;
+
+  cursor:pointer;
+
+  z-index:1000;
+
+  text-shadow:0 2px 8px rgba(0,0,0,0.6);
+
+}
+
+
+/* LOGIN CARD */
+.login-card{
+
+  width:400px;
+
+  padding:50px;
+
+  background:rgba(255,255,255,0.10);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border-radius:16px;
+
+  border:1px solid rgba(255,255,255,0.25);
+
+  box-shadow:
+      0 12px 40px rgba(0,0,0,0.35);
+
+  text-align:center;
+
+  color:white;
+
+  animation:fadeUp 0.9s ease;
+
+}
+
+.login-card h1{
+  margin-bottom:10px;
+}
+
+.subtitle{
+  font-size:14px;
+  opacity:0.9;
+  margin-bottom:25px;
+}
+
+
+/* INPUT */
+
+.input-field{
+
+  width:100%;
+
+  padding:12px;
+
+  margin:12px 0;
+
+  border:none;
+
+  border-radius:6px;
+
+  outline:none;
+
+  font-size:14px;
+}
+
+
+/* PASSWORD */
+
+.password-wrapper{
+  position:relative;
+}
+
+.eye{
+
+  position:absolute;
+
+  right:12px;
+
+  top:15px;
+
+  cursor:pointer;
+}
+
+
+/* BUTTON */
+
+.login-button{
+
+  width:100%;
+
+  padding:12px;
+
+  margin-top:20px;
+
+  border:none;
+
+  border-radius:30px;
+
+  background:#1a8f3c;
+
+  color:white;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:all 0.3s ease;
+}
+
+.login-button:hover{
+
+  background:#157333;
+
+  transform:scale(1.04);
+}
+
+
+/* FORGOT */
+
+.forgot{
+
+  display:block;
+
+  margin-top:15px;
+
+  color:white;
+
+  text-decoration:underline;
+
+  font-size:14px;
+}
+
+
+/* FOOTER */
+
+.login-footer{
+
+  position:absolute;
+
+  bottom:20px;
+
+  color:white;
+
+  font-size:13px;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+@keyframes fadeDown{
+
+  from{
+    opacity:0;
+    transform:translate(-50%, -30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translate(-50%, 0);
+  }
+
+}

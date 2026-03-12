@@ -1,0 +1,177 @@
+.sidebar{
+
+    width:250px;
+    height:100vh;
+    
+    background:
+    linear-gradient(180deg,#0F172A,#0B1220);
+    
+    color:#E5E7EB;
+    
+    display:flex;
+    flex-direction:column;
+    
+    padding:24px 18px;
+    
+    transition:all 0.3s ease;
+    
+    border-right:1px solid rgba(255,255,255,0.04);
+    
+    }
+    
+    /* collapsed */
+    
+    .sidebar.collapsed{
+    width:80px;
+    }
+    
+    /* HEADER */
+    
+    .sidebar-header{
+    
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    
+    margin-bottom:40px;
+    
+    }
+    
+    /* LOGO */
+    
+    .logo{
+    
+    font-size:20px;
+    font-weight:700;
+    
+    color:white;
+    
+    letter-spacing:0.4px;
+    
+    }
+    
+    /* collapse button */
+    
+    .collapse-btn{
+    
+    cursor:pointer;
+    font-size:18px;
+    
+    color:#9CA3AF;
+    
+    }
+    
+    /* MENU */
+    
+    .sidebar ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+    }
+    
+    .sidebar li{
+    margin-bottom:10px;
+    }
+    
+    /* LINK */
+    
+    .sidebar a{
+    
+    display:flex;
+    align-items:center;
+    
+    gap:14px;
+    
+    padding:12px 14px;
+    
+    border-radius:10px;
+    
+    text-decoration:none;
+    
+    color:#CBD5F5;
+    
+    font-size:15px;
+    
+    transition:all 0.2s ease;
+    
+    }
+    
+    /* hover */
+    
+    .sidebar a:hover{
+    
+    background:#1E293B;
+    
+    color:white;
+    
+    }
+    
+    /* active menu */
+    
+    .sidebar a.active{
+    
+    background:#3B82F6;
+    
+    color:white;
+    
+    }
+    
+    /* icon */
+    
+    .sidebar svg{
+    font-size:17px;
+    }
+
+    .sidebar{
+        animation:slideIn 0.4s ease;
+        }
+        
+        @keyframes slideIn{
+        
+        from{
+        transform:translateX(-20px);
+        opacity:0;
+        }
+        
+        to{
+        transform:translateX(0);
+        opacity:1;
+        }
+        
+        }
+        .dashboard-layout{
+            display:flex;
+            height:100vh;
+            overflow:hidden;
+            }
+
+            .logout-section{
+
+                position:absolute;
+                bottom:20px;
+                width:100%;
+                padding:10px;
+                
+                }
+                
+                .logout-btn{
+                
+                width:100%;
+                background:none;
+                border:none;
+                color:white;
+                display:flex;
+                align-items:center;
+                gap:10px;
+                cursor:pointer;
+                font-size:15px;
+                padding:10px;
+                
+                }
+                
+                .logout-btn:hover{
+                
+                background:rgba(255,255,255,0.1);
+                border-radius:6px;
+                
+                }
